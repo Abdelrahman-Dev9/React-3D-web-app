@@ -1,7 +1,9 @@
+import NavBar from "./components/NavBar";
+
 const App = () => {
   return (
     <main>
-      <h1>hello </h1>
+      <NavBar />
     </main>
   );
 };
